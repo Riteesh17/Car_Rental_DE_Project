@@ -5,6 +5,9 @@ This project implements an end-to-end Azure data engineering pipeline for car re
 ## Project Scope
 
 The pipeline ingests sales data from CSV files, loads data into a source SQL table, incrementally copies new rows into a bronze layer, transforms data into a silver layer, and builds dimensional/fact tables in a gold layer.
+## Power Report Pages
+<img width="1917" height="1022" alt="image" src="https://github.com/user-attachments/assets/3386bde5-78f4-4f02-b101-39bb70388381" />
+<img width="1917" height="1022" alt="image" src="https://github.com/user-attachments/assets/a9a0b4e3-ddfa-4d10-90b1-5adc59bf18a9" />
 
 ## Architecture Summary
 
